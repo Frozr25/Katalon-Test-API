@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Create User</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3e9bae32-f5ad-494b-94af-5c1f84e942fe</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>93437d3f-20ef-4511-813d-4ab049c3048d</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>0</defaultValue>
+      <description></description>
+      <id>93437d3f-20ef-4511-813d-4ab049c3048d</id>
+      <masked>true</masked>
+      <name>username</name>
+   </variable>
+</TestCaseEntity>
